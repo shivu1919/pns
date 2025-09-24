@@ -1,0 +1,16 @@
+table, tr,th,td{
+    border: 1px solid black;
+    border-collapse: collapse;
+    font-size: 20px;
+    text-align: center;
+}
+
+input{
+    height: 45px;
+    width: 300px;
+    font-size: 18px;
+    border-radius: 12px;
+    border: 1px solid black;
+    outline: none;
+    padding-left: 10px;
+}
