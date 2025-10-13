@@ -8,7 +8,7 @@ function Home() {
 
 
     function student(){
-        axios.get("http://localhost:8080/students?page=0&size=3")
+        axios.get("https://paginationandsorting-1-0.onrender.com/students?page=0&size=3")
         .then((res)=>{
             navigate("/student", {
                 state:{
@@ -19,7 +19,7 @@ function Home() {
     }
 
     function allStudents(){
-        axios.get("http://localhost:8080/all-Students")
+        axios.get("https://paginationandsorting-1-0.onrender.com/all-Students")
         .then((res)=>{
             navigate("/all-students", {
                 state:{

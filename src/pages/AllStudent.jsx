@@ -10,7 +10,7 @@ function AllStudent() {
     const navigate = useNavigate()
 
     function sortStudent(pattern){
-        axios.get( `http://localhost:8080/sort-students?pattern=${pattern}`)
+        axios.get( `https://paginationandsorting-1-0.onrender.com/sort-students?pattern=${pattern}`)
         .then((res)=>{
             setList(res.data)
         })

@@ -20,7 +20,7 @@ function Student() {
             alert("You are already on the first page")
         }
         else{
-            axios.get(`http://localhost:8080/students?page=${current-2}&size=3`)
+            axios.get(`https://paginationandsorting-1-0.onrender.com/students?page=${current-2}&size=3`)
             .then((res)=>{
                 setList(res.data.content)
                 setCurrent(res.data.pageable.pageNumber+1)
@@ -34,7 +34,7 @@ function Student() {
             alert("You are already on the last page")
         }
         else{
-            axios.get(`http://localhost:8080/students?page=${current}&size=3`)
+            axios.get(`https://paginationandsorting-1-0.onrender.com/students?page=${current}&size=3`)
             .then((res)=>{
                 setList(res.data.content)
                 setCurrent(res.data.pageable.pageNumber+1)
